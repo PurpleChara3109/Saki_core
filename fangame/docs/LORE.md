@@ -1,6 +1,6 @@
 # Pokémon Anima: Reminiscence — Univers et histoire (partie 1 : vision, règles, univers, histoire)
 
-Ce document regroupe l'univers, l'histoire et les personnages. 
+Ce document regroupe l'univers, l'histoire et les personnages. Les règles chiffrées et le code sont dans le document [Pokémon Anima — Détails techniques et code](https://claude.ai/code/artifact/a7f5d3ff-19d6-4624-9b3d-094b2e372847).
 
 **Sommaire**
 

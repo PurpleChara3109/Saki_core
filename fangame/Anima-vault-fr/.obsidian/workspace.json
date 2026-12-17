@@ -11,23 +11,28 @@
             "id": "f11f79c14ac179da",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Personnages/Rivaux.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Rivaux"
             }
           },
           {
             "id": "fcc21c734e98cbbc",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -47,7 +52,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -172,15 +179,32 @@
       "bases:Create new base": false
     }
   },
-  "active": "f11f79c14ac179da",
+  "active": "fcc21c734e98cbbc",
   "lastOpenFiles": [
     "Untitled.canvas",
-    "Factions/Ordre du Souffle.md",
-    "2026-10-26.md",
-    "Questions ouvertes.md",
-    "Univers/Pokemon de depart.md",
     "Personnages/Rivaux.md",
+    "2026-10-26.md",
+    "Personnages/Armand Tessier.md",
+    "Personnages/Champion.md",
+    "Univers/Veines et Relais.md",
+    "Personnages/Chefs de Relais/Gaspard Le Gall.md",
+    "Regles/Voies de maitrise.md",
+    "Regles/Variantes du Don.md",
+    "Regles/Effacement.md",
+    "Regles/Distillation.md",
+    "Regles/Combat (resume).md",
+    "Regles/Cohesion.md",
+    "Regles/Cinq lois.md",
+    "Regles/Trois regles d-or.md",
+    "Lexique.md",
+    "Univers/Pokemon de depart.md",
+    "Univers/Duels de la demo.md",
     "Univers/Ryven.md",
+    "Univers/Type Aria.md",
+    "Univers/Selection de Ryven.md",
+    "Univers/Origine du monde.md",
+    "Factions/Ordre du Souffle.md",
+    "Questions ouvertes.md",
     "Personnages/Chefs de Relais/Thais Morel.md",
     "00 - Accueil.md"
   ]
